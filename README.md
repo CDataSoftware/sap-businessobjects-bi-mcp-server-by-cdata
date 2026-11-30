@@ -1,10 +1,7 @@
 # sap-businessobjects-bi-mcp-server-by-cdata
 <!-- deprecation-banner -->
-> [!WARNING]
-> **This repository is deprecated and archived.** It is no longer maintained and will not receive updates or fixes.
->
-> - **Agentic coding** (Claude Code, Cursor, GitHub Copilot, and similar tools): use the [CData CLI](https://www.cdata.com/solutions/cli/) to give coding agents live access to SAP BusinessObjects BI data.
-> - **Enterprise AI and MCP**: use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP platform, to connect AI assistants and agents to SAP BusinessObjects BI and other enterprise data.
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** To give Claude, ChatGPT, Cursor, and other AI tools live access to SAP BusinessObjects BI data, use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP server for SAP BusinessObjects BI and hundreds of other sources. No drivers or local setup required.
 
 CData's Model Context Protocol (MCP) Server for SAP BusinessObjects BI
 
